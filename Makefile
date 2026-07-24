@@ -5,7 +5,7 @@
 # platform, with CGO disabled. No go.sum, no vendoring, no C compiler.
 
 BINARY  := contextos
-PKG     := github.com/contextos/contextos
+PKG     := github.com/unisghimire/contextos
 CMD     := ./cmd/contextos
 BIN_DIR := bin
 VERSION ?= $(shell git describe --tags --always --dirty 2>/dev/null || echo dev)
@@ -64,7 +64,7 @@ cover: test ## Open the HTML coverage report
 
 .PHONY: docker
 docker: ## Build the Docker image
-	docker build -t contextos/contextos:$(VERSION) -f deployments/Dockerfile .
+	docker build -t unisghimire/contextos:$(VERSION) -f deployments/Dockerfile .
 
 .PHONY: clean
 clean: ## Remove build artifacts

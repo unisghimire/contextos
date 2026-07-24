@@ -16,8 +16,8 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/contextos/contextos/internal/domain"
-	"github.com/contextos/contextos/internal/domain/entity"
+	"github.com/unisghimire/contextos/internal/domain"
+	"github.com/unisghimire/contextos/internal/domain/entity"
 )
 
 // Parser parses Go source files. The zero value is ready to use and safe for

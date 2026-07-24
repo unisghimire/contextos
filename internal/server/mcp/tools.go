@@ -7,8 +7,8 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/contextos/contextos/internal/domain/entity"
-	"github.com/contextos/contextos/internal/domain/repository"
+	"github.com/unisghimire/contextos/internal/domain/entity"
+	"github.com/unisghimire/contextos/internal/domain/repository"
 )
 
 // toolHandler executes a tool and returns its textual result.

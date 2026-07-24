@@ -9,7 +9,7 @@ You only need the Go toolchain (1.23+) for the core — it builds with `CGO_ENAB
 has no C dependencies.
 
 ```bash
-git clone https://github.com/contextos/contextos && cd contextos
+git clone https://github.com/unisghimire/contextos && cd contextos
 make build        # ./bin/contextos
 make test         # race + coverage
 make ci           # fmt + vet + lint + test (run this before pushing)

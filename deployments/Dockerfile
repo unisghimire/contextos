@@ -15,9 +15,9 @@ ARG DATE=unknown
 ENV CGO_ENABLED=0
 RUN go build -trimpath \
     -ldflags "-s -w \
-      -X github.com/contextos/contextos/internal/telemetry.Version=${VERSION} \
-      -X github.com/contextos/contextos/internal/telemetry.Commit=${COMMIT} \
-      -X github.com/contextos/contextos/internal/telemetry.BuildDate=${DATE}" \
+      -X github.com/unisghimire/contextos/internal/telemetry.Version=${VERSION} \
+      -X github.com/unisghimire/contextos/internal/telemetry.Commit=${COMMIT} \
+      -X github.com/unisghimire/contextos/internal/telemetry.BuildDate=${DATE}" \
     -o /out/contextos ./cmd/contextos
 
 # --- runtime stage ---------------------------------------------------------

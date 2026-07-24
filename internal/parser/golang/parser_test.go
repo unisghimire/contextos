@@ -4,8 +4,8 @@ import (
 	"context"
 	"testing"
 
-	"github.com/contextos/contextos/internal/domain"
-	"github.com/contextos/contextos/internal/domain/entity"
+	"github.com/unisghimire/contextos/internal/domain"
+	"github.com/unisghimire/contextos/internal/domain/entity"
 )
 
 const sampleSrc = `// Package sample demonstrates parsing.

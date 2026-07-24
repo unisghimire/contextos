@@ -118,8 +118,8 @@ package rust
 import (
     "context"
 
-    "github.com/contextos/contextos/internal/domain"
-    "github.com/contextos/contextos/internal/domain/entity"
+    "github.com/unisghimire/contextos/internal/domain"
+    "github.com/unisghimire/contextos/internal/domain/entity"
 )
 
 // register the .rs extension so the indexer can detect Rust files.

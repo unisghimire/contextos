@@ -18,9 +18,9 @@ import (
 	"sync"
 	"time"
 
-	"github.com/contextos/contextos/internal/domain"
-	"github.com/contextos/contextos/internal/domain/entity"
-	"github.com/contextos/contextos/internal/domain/repository"
+	"github.com/unisghimire/contextos/internal/domain"
+	"github.com/unisghimire/contextos/internal/domain/entity"
+	"github.com/unisghimire/contextos/internal/domain/repository"
 )
 
 // maxFileSize caps the size of a file the indexer will read and parse. Larger

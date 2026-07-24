@@ -5,9 +5,9 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/contextos/contextos/internal/domain"
-	"github.com/contextos/contextos/internal/domain/entity"
-	"github.com/contextos/contextos/internal/domain/repository"
+	"github.com/unisghimire/contextos/internal/domain"
+	"github.com/unisghimire/contextos/internal/domain/entity"
+	"github.com/unisghimire/contextos/internal/domain/repository"
 )
 
 func newStore(t *testing.T) *Store {

@@ -3,7 +3,7 @@ package domain
 import (
 	"context"
 
-	"github.com/contextos/contextos/internal/domain/entity"
+	"github.com/unisghimire/contextos/internal/domain/entity"
 )
 
 // IndexOptions controls an indexing run.

@@ -9,14 +9,14 @@ import (
 	"context"
 	"log/slog"
 
-	"github.com/contextos/contextos/internal/domain"
-	"github.com/contextos/contextos/internal/domain/entity"
-	"github.com/contextos/contextos/internal/domain/repository"
-	"github.com/contextos/contextos/internal/graph"
-	"github.com/contextos/contextos/internal/indexer"
-	"github.com/contextos/contextos/internal/parser"
-	"github.com/contextos/contextos/internal/search"
-	"github.com/contextos/contextos/internal/storage/memstore"
+	"github.com/unisghimire/contextos/internal/domain"
+	"github.com/unisghimire/contextos/internal/domain/entity"
+	"github.com/unisghimire/contextos/internal/domain/repository"
+	"github.com/unisghimire/contextos/internal/graph"
+	"github.com/unisghimire/contextos/internal/indexer"
+	"github.com/unisghimire/contextos/internal/parser"
+	"github.com/unisghimire/contextos/internal/search"
+	"github.com/unisghimire/contextos/internal/storage/memstore"
 )
 
 // Engine is an opened ContextOS index. It is safe for concurrent reads; indexing

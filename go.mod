@@ -4,6 +4,6 @@
 //
 // Optional capabilities (tree-sitter language backends, embedding providers)
 // are added behind build tags and never pulled into the default build.
-module github.com/contextos/contextos
+module github.com/unisghimire/contextos
 
 go 1.23

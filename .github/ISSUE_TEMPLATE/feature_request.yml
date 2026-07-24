@@ -10,9 +10,9 @@ body:
         trying to solve so we can evaluate the best solution.
 
         Before submitting, please check the
-        [roadmap and existing requests](https://github.com/contextos/contextos/issues)
+        [roadmap and existing requests](https://github.com/unisghimire/contextos/issues)
         and the
-        [Discussions](https://github.com/contextos/contextos/discussions).
+        [Discussions](https://github.com/unisghimire/contextos/discussions).
 
   - type: textarea
     id: problem

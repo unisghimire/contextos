@@ -5,7 +5,7 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/contextos/contextos/internal/domain/entity"
+	"github.com/unisghimire/contextos/internal/domain/entity"
 )
 
 // SearchSymbols ranks symbols by lexical relevance to text. It is a scored

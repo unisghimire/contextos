@@ -7,9 +7,9 @@ import (
 	"sort"
 	"sync"
 
-	"github.com/contextos/contextos/internal/domain"
-	"github.com/contextos/contextos/internal/domain/entity"
-	"github.com/contextos/contextos/internal/parser/golang"
+	"github.com/unisghimire/contextos/internal/domain"
+	"github.com/unisghimire/contextos/internal/domain/entity"
+	"github.com/unisghimire/contextos/internal/parser/golang"
 )
 
 // Registry is a concurrency-safe implementation of domain.ParserRegistry.

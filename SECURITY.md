@@ -29,7 +29,7 @@ Report privately through either of the following channels:
    wish to encrypt your report, request our PGP key in an initial plaintext
    message and we will respond with it.
 2. **GitHub private advisory:** open a
-   [private security advisory](https://github.com/contextos/contextos/security/advisories/new)
+   [private security advisory](https://github.com/unisghimire/contextos/security/advisories/new)
    directly on the repository.
 
 Please include as much of the following as you can:

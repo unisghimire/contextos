@@ -47,4 +47,4 @@ Go SDK — all with **zero third-party dependencies**.
   builds with `CGO_ENABLED=0`, and produces a single static binary on any
   platform.
 
-[Unreleased]: https://github.com/contextos/contextos/commits/main
+[Unreleased]: https://github.com/unisghimire/contextos/commits/main

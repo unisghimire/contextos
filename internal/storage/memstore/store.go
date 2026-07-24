@@ -20,9 +20,9 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/contextos/contextos/internal/domain"
-	"github.com/contextos/contextos/internal/domain/entity"
-	"github.com/contextos/contextos/internal/domain/repository"
+	"github.com/unisghimire/contextos/internal/domain"
+	"github.com/unisghimire/contextos/internal/domain/entity"
+	"github.com/unisghimire/contextos/internal/domain/repository"
 )
 
 // snapshotFile is the name of the gob file within the store directory.

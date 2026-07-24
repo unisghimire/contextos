@@ -8,10 +8,10 @@
 
 **The fastest local, semantic context engine for AI coding assistants.**
 
-[![CI](https://github.com/contextos/contextos/actions/workflows/ci.yml/badge.svg)](https://github.com/contextos/contextos/actions/workflows/ci.yml)
-[![Go Reference](https://pkg.go.dev/badge/github.com/contextos/contextos.svg)](https://pkg.go.dev/github.com/contextos/contextos)
-[![Go Report Card](https://goreportcard.com/badge/github.com/contextos/contextos)](https://goreportcard.com/report/github.com/contextos/contextos)
-[![Release](https://img.shields.io/github/v/release/contextos/contextos?sort=semver)](https://github.com/contextos/contextos/releases)
+[![CI](https://github.com/unisghimire/contextos/actions/workflows/ci.yml/badge.svg)](https://github.com/unisghimire/contextos/actions/workflows/ci.yml)
+[![Go Reference](https://pkg.go.dev/badge/github.com/unisghimire/contextos.svg)](https://pkg.go.dev/github.com/unisghimire/contextos)
+[![Go Report Card](https://goreportcard.com/badge/github.com/unisghimire/contextos)](https://goreportcard.com/report/github.com/unisghimire/contextos)
+[![Release](https://img.shields.io/github/v/release/unisghimire/contextos?sort=semver)](https://github.com/unisghimire/contextos/releases)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 </div>
@@ -111,13 +111,13 @@ and the indexing pipeline.
 
 ```bash
 # Go install (recommended; zero dependencies, CGO-free)
-go install github.com/contextos/contextos/cmd/contextos@latest
+go install github.com/unisghimire/contextos/cmd/contextos@latest
 
 # Docker (static scratch image)
-docker run --rm -v "$PWD:/repo" contextos/contextos index /repo
+docker run --rm -v "$PWD:/repo" unisghimire/contextos index /repo
 
 # From source
-git clone https://github.com/contextos/contextos && cd contextos && make build
+git clone https://github.com/unisghimire/contextos && cd contextos && make build
 ```
 
 No `go.sum`, no C compiler, no runtime services required — `go build ./...` just works.

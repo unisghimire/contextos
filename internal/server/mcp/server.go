@@ -14,9 +14,9 @@ import (
 	"log/slog"
 	"sync"
 
-	"github.com/contextos/contextos/internal/domain/entity"
-	"github.com/contextos/contextos/internal/telemetry"
-	"github.com/contextos/contextos/pkg/sdk"
+	"github.com/unisghimire/contextos/internal/domain/entity"
+	"github.com/unisghimire/contextos/internal/telemetry"
+	"github.com/unisghimire/contextos/pkg/sdk"
 )
 
 // protocolVersion is the MCP revision this server implements.

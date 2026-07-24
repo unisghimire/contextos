@@ -12,7 +12,7 @@ package repository
 import (
 	"context"
 
-	"github.com/contextos/contextos/internal/domain/entity"
+	"github.com/unisghimire/contextos/internal/domain/entity"
 )
 
 // SymbolFilter narrows a symbol query. Empty fields impose no constraint, so

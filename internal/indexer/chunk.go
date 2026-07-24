@@ -1,6 +1,6 @@
 package indexer
 
-import "github.com/contextos/contextos/internal/domain/entity"
+import "github.com/unisghimire/contextos/internal/domain/entity"
 
 // chunkableKinds are the symbol kinds whose source text is worth storing as a
 // retrievable chunk. Declarations (functions, methods, types) carry meaningful,
