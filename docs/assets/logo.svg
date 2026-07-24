@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200" role="img" aria-label="ContextOS">
+  <title>ContextOS</title>
+  <defs>
+    <linearGradient id="ctxGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6366F1"/>
+      <stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded card background -->
+  <rect x="8" y="8" width="184" height="184" rx="40" fill="url(#ctxGrad)"/>
+
+  <!-- Nested "context" boxes -->
+  <rect x="52" y="52" width="96" height="96" rx="18" fill="none" stroke="#EDE9FE" stroke-width="7" opacity="0.55"/>
+  <rect x="72" y="72" width="56" height="56" rx="12" fill="none" stroke="#FFFFFF" stroke-width="7"/>
+
+  <!-- Curly-brace context marks -->
+  <path d="M78 74c-10 0-14 5-14 14v8c0 5-3 8-8 8 5 0 8 3 8 8v8c0 9 4 14 14 14"
+        fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M122 74c10 0 14 5 14 14v8c0 5 3 8 8 8-5 0-8 3-8 8v8c0 9-4 14-14 14"
+        fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Center dot -->
+  <circle cx="100" cy="100" r="7" fill="#FFFFFF"/>
+
+  <!-- Wordmark -->
+  <text x="100" y="180" text-anchor="middle"
+        font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif"
+        font-size="20" font-weight="700" letter-spacing="0.5" fill="#FFFFFF">ContextOS</text>
+</svg>

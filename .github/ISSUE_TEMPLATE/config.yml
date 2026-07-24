@@ -1,0 +1,7 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions & Discussions
+    url: https://github.com/contextos/contextos/discussions
+    about: >
+      Have a question, an idea, or want to share how you use ContextOS? Please
+      start a discussion instead of opening an issue.

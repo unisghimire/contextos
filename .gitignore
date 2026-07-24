@@ -1,0 +1,38 @@
+# Binaries
+/bin/
+/dist/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+contextos
+contextos.exe
+
+# Test & coverage artifacts
+*.test
+*.out
+coverage.txt
+coverage.html
+/testdata/tmp/
+
+# ContextOS index & cache (default local store location)
+.contextos/
+*.contextos.db
+*.contextos.db-*
+
+# Go workspace
+go.work
+go.work.sum
+
+# Editors / OS
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
+.DS_Store
+Thumbs.db
+
+# Local env
+.env
+*.local

@@ -1,0 +1,98 @@
+name: Bug report
+description: Report a problem with ContextOS so we can fix it.
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to file a bug report! Please fill out the
+        sections below so we can reproduce and fix the issue quickly.
+
+        Before submitting, please search
+        [existing issues](https://github.com/contextos/contextos/issues) to
+        avoid duplicates.
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: A clear and concise description of the bug.
+      placeholder: Tell us what you saw and why it was unexpected.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: >
+        List the exact steps, including the `contextos` command(s) you ran.
+        A minimal repository or snippet that triggers the bug is enormously
+        helpful.
+      placeholder: |
+        1. cd into repo
+        2. contextos init
+        3. contextos index
+        4. contextos search "..."
+        5. See error
+      value: |
+        1.
+        2.
+        3.
+
+        Command used:
+        ```
+        contextos ...
+        ```
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What did you expect to happen instead?
+    validations:
+      required: true
+
+  - type: textarea
+    id: version
+    attributes:
+      label: Version
+      description: >
+        Paste the full output of `contextos version`.
+      render: text
+      placeholder: contextos version ...
+    validations:
+      required: true
+
+  - type: input
+    id: os-arch
+    attributes:
+      label: OS / architecture
+      description: e.g. macOS 14 (arm64), Ubuntu 24.04 (amd64), Windows 11 (amd64).
+      placeholder: macOS 14 (arm64)
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant logs or output
+      description: >
+        Paste any error output, stack traces, or logs. This will be
+        automatically formatted as code, so no backticks are needed.
+      render: shell
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Confirmation
+      options:
+        - label: I searched existing issues and did not find a duplicate.
+          required: true
+        - label: I am running the latest available release.
+          required: false

@@ -1,0 +1,19 @@
+# Normalise all text files to LF in the repository and working tree so builds,
+# gofmt, and CI behave identically on Linux, macOS, and Windows.
+* text=auto eol=lf
+
+*.go     text eol=lf
+*.md     text eol=lf
+*.yml    text eol=lf
+*.yaml   text eol=lf
+*.json   text eol=lf
+*.sh     text eol=lf
+*.mod    text eol=lf
+Makefile text eol=lf
+Dockerfile text eol=lf
+
+# Binary assets (none tracked yet, but future-proofed).
+*.png binary
+*.jpg binary
+*.gif binary
+*.ico binary

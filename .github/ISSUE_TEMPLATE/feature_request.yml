@@ -1,0 +1,62 @@
+name: Feature request
+description: Suggest an idea or improvement for ContextOS.
+title: "[Feature]: "
+labels: ["enhancement", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping shape ContextOS! Please describe the problem you're
+        trying to solve so we can evaluate the best solution.
+
+        Before submitting, please check the
+        [roadmap and existing requests](https://github.com/contextos/contextos/issues)
+        and the
+        [Discussions](https://github.com/contextos/contextos/discussions).
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem statement
+      description: >
+        What problem are you facing? Is your request related to a specific
+        workflow or limitation? "I'm always frustrated when..."
+      placeholder: Describe the problem, not just the solution.
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+      description: A clear description of what you'd like to happen.
+      placeholder: >
+        e.g. Add a `contextos watch` command that re-indexes on file changes.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Any alternative solutions or workarounds you've considered.
+    validations:
+      required: false
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: >
+        Add any other context, mockups, links, or examples that would help us
+        understand the request.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Confirmation
+      options:
+        - label: I searched existing issues and discussions for a similar request.
+          required: true
